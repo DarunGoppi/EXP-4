@@ -2,7 +2,7 @@
 
 | **Name:*DARUN GOPPI G * | | **Reg. No.:*26018292 * | |
 |---|---|---|---|
-| **Date:03/12/2026** | | **Batch / Section:26ODJ121** | |
+| **Date:28/10/2026** | | **Batch / Section:26ODJ121** | |
 
 ---
 
